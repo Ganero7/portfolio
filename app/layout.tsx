@@ -31,6 +31,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Abdul Aziz Al Khatib" }],
   creator: "Abdul Aziz Al Khatib",
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
   openGraph: {
     type: "website",
     locale: "de_DE",

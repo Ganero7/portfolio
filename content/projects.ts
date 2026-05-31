@@ -28,6 +28,12 @@ export type WorkflowStep = {
 
 export type Project = {
   slug: string;
+  /**
+   * Steuert, ob das Projekt als große "Featured"-Karte (true) oder als
+   * kompakte, aufklappbare Karte unter "Weitere Projekte" (false) erscheint.
+   * Fehlt das Feld, gilt das Projekt als nicht hervorgehoben (false).
+   */
+  featured?: boolean;
   title: string;
   shortTitle: string;
   /** Kurzbeschreibung für die Projektkarte auf der Startseite */
@@ -50,6 +56,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "ai-document-sorter",
+    featured: true,
     title: "KI-Dokumentensortierer",
     shortTitle: "AI Document Sorter",
     summary:
@@ -143,6 +150,7 @@ export const projects: Project[] = [
   },
   {
     slug: "finance-manager",
+    featured: true,
     title: "Finanz Manager",
     shortTitle: "Finance Manager",
     summary:
@@ -212,8 +220,83 @@ export const projects: Project[] = [
       { src: "/projects/finance-database.svg", caption: "Datenbankverwaltung (Access)" },
     ],
   },
+  {
+    slug: "excel-vba-kunden-rechnungen",
+    featured: false,
+    title: "Kunden- und Rechnungsverwaltung mit Excel/VBA",
+    shortTitle: "Excel VBA Business Tool",
+    summary:
+      "Excel/VBA-Tool zur Verwaltung von Kunden, Rechnungen, Artikeln und Preisen. Die Anwendung nutzt UserForms, Makros und Formeln, um Rechnungen schneller zu erstellen und manuelle Eingabefehler zu reduzieren.",
+    description:
+      "Eine Excel-basierte Anwendung zur Verwaltung von Kunden, Rechnungen, Artikeln und Preisen. Das Projekt wurde entwickelt, um wiederkehrende Büroprozesse zu vereinfachen, Fehler bei der manuellen Eingabe zu reduzieren und Rechnungen schneller sowie strukturierter zu erstellen.",
+    problem:
+      "In kleinen Organisationen oder Unternehmen werden Kunden- und Rechnungsdaten oft manuell in Excel eingetragen. Das kostet Zeit und erhöht das Risiko von Tippfehlern, falschen Preisen, vergessenen Kundendaten oder unvollständigen Rechnungen.",
+    solution:
+      "Ich habe eine Excel-Anwendung mit VBA-Makros, UserForms, verbundenen Tabellen und Formeln entwickelt. Mitarbeiter können Kundendaten über eine Benutzeroberfläche eintragen, Rechnungen automatisch erstellen und Kundendaten sowie Artikelpreise aus anderen Tabellen übernehmen lassen. Dadurch wird der Arbeitsprozess vereinfacht und die Fehlerquote reduziert.",
+    features: [
+      "Kundenverwaltung über eine eigene UserForm",
+      "Eingabe von persönlichen Daten, Schulinformationen, Elterninformationen, Kursinformationen und Jobcenter-Daten",
+      "Automatisches Speichern der Kundendaten in Excel-Tabellen",
+      "Rechnungsformular mit professioneller Rechnungsansicht",
+      "Automatisches Erstellen einer neuen Rechnung per Button",
+      "Speichern und Drucken von Rechnungen per Button",
+      "Automatische Rechnungsnummer",
+      "Verbindung zwischen Kundenverwaltung, Artikelliste und Preistabelle",
+      "Automatisches Ausfüllen von Kundendaten über Kundennummer",
+      "Automatisches Ausfüllen von Artikeldaten und Preisen über Artikelnummer",
+      "Excel-Formeln zur Berechnung von Gesamtbetrag, Rabatt, MwSt. und Endbetrag",
+      "VBA-Makros zur Vereinfachung wiederkehrender Arbeitsschritte",
+      "Reduzierung manueller Fehler bei Rechnungen und Kundendaten",
+      "Strukturierte Trennung von Kunden, Preisen, Rechnungen und Formularen",
+    ],
+    technologies: [
+      "Excel",
+      "VBA",
+      "UserForms",
+      "Makros",
+      "Excel-Formeln",
+      "Tabellenverknüpfungen",
+      "Rechnungsautomatisierung",
+      "Datenverwaltung",
+    ],
+    learned: [
+      "Automatisierung von Excel-Arbeitsprozessen mit VBA",
+      "Erstellung von UserForms für einfache Dateneingabe",
+      "Verbindung mehrerer Excel-Tabellen",
+      "Nutzung von Formeln zur automatischen Berechnung",
+      "Aufbau einer einfachen Kundenverwaltung",
+      "Erstellung eines Rechnungsprozesses mit weniger manuellen Schritten",
+      "Fehlerreduzierung durch strukturierte Eingabemasken",
+      "Entwicklung praktischer Business-Tools für echte Arbeitsabläufe",
+    ],
+    highlights: [
+      "Kunden-, Rechnungs- & Preisverwaltung in Excel",
+      "UserForms, Makros & automatische Berechnungen",
+      "Schnellere Rechnungen & weniger Eingabefehler",
+    ],
+    // TODO: Ersetze diese Platzhalter durch echte Screenshots in /public/projects/
+    // Datenschutz-Hinweis: Private Kunden-/Firmennamen auf echten Screenshots unkenntlich machen.
+    screenshots: [
+      {
+        src: "/projects/excel-invoice.svg",
+        caption:
+          "Automatisiertes Rechnungsformular mit Kundendaten, Positionen, Berechnungen und Makro-Buttons.",
+      },
+      {
+        src: "/projects/excel-customer-form.svg",
+        caption:
+          "Benutzerfreundliche Eingabemaske zur strukturierten Erfassung von Kundendaten.",
+      },
+    ],
+  },
 ];
 
 export function getProject(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);
 }
+
+/** Hervorgehobene Projekte (große Karten auf der Startseite). */
+export const featuredProjects = projects.filter((p) => p.featured);
+
+/** Weitere Projekte (kompakte, aufklappbare Karten). */
+export const otherProjects = projects.filter((p) => !p.featured);

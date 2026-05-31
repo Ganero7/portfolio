@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AK Monogramm">
+  <defs>
+    <linearGradient id="ak-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hintergrund: abgerundetes Quadrat, dunkles Navy -->
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#ak-bg)"/>
+
+  <!-- Monogramm "AK" als geometrische Striche -->
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- A -->
+    <path d="M14 46 L21 18 L28 46"/>
+    <path d="M16.6 37 L25.4 37"/>
+    <!-- K -->
+    <path d="M38 18 L38 46"/>
+    <path d="M50 18 L38 32 L50 46"/>
+  </g>
+
+  <!-- Indigo-Akzentlinie als Entwickler-Touch -->
+  <rect x="14" y="51.5" width="36" height="3" rx="1.5" fill="#4f46e5"/>
+</svg>

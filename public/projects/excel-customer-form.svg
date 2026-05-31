@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Excel/VBA – UserForm Neu Kunde">
+  <style>.s{font-family:'Inter',system-ui,'Segoe UI',sans-serif;}.lbl{fill:#334155;}.h{fill:#4f46e5;font-weight:800;}</style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <!-- UserForm-Fenster -->
+  <rect x="30" y="20" width="1220" height="684" rx="8" fill="#eef1f5" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Titelleiste -->
+  <rect x="30" y="20" width="1220" height="30" rx="8" fill="#334155"/><rect x="30" y="36" width="1220" height="14" fill="#334155"/>
+  <text x="50" y="40" class="s" font-size="13" font-weight="700" fill="#ffffff">Neu Kunde</text>
+  <path d="M1218 28 l14 14 M1232 28 l-14 14" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- ===== Persönliche Daten ===== -->
+  <text x="55" y="86" class="s h" font-size="22">Personliche Daten</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="55" y="116" class="lbl">Name</text><rect x="150" y="104" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="146" class="lbl">Tel. Nummer</text><rect x="150" y="134" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="176" class="lbl">E-Mail</text><rect x="150" y="164" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="330" y="116" class="lbl">Geburtsdatum</text><rect x="430" y="104" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="330" y="142" class="lbl">Adresse  | Str.</text><rect x="430" y="134" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="330" y="160" class="lbl">PLZ , ORT</text>
+    <text x="330" y="176" class="lbl">Informationen</text><rect x="430" y="164" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+
+  <!-- ===== Schul Informationen ===== -->
+  <text x="620" y="86" class="s h" font-size="22">Schul Informationen</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="620" y="116" class="lbl">Schule</text><rect x="780" y="104" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="620" y="146" class="lbl">Klasse</text><rect x="780" y="134" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="620" y="176" class="lbl">Seit wann in der Schule</text><rect x="780" y="164" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="620" y="206" class="lbl">Antrag/ Schule</text><rect x="780" y="194" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+
+  <!-- ===== Schul Noten ===== -->
+  <text x="965" y="86" class="s h" font-size="22">Schul Noten</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="965" y="116" class="lbl">Deutsch</text><rect x="1050" y="104" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="965" y="146" class="lbl">Mathe</text><rect x="1050" y="134" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="965" y="176" class="lbl">English</text><rect x="1050" y="164" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+
+  <!-- ===== Eltern Information ===== -->
+  <text x="55" y="240" class="s h" font-size="22">Eltern Information</text>
+  <!-- Vater -->
+  <rect x="55" y="252" width="120" height="14" fill="#c7ccd4"/><text x="60" y="263" class="s" font-size="12" font-weight="700" fill="#334155">Vater</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="55" y="296" class="lbl">Name</text><rect x="150" y="284" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="324" class="lbl">Tel. Nummer</text><rect x="150" y="312" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="352" class="lbl">E-Mail</text><rect x="150" y="340" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="320" y="296" class="lbl">Geburtsdatum</text><rect x="420" y="284" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="320" y="322" class="lbl">Adresse  | Str.</text><rect x="420" y="312" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="320" y="340" class="lbl">PLZ , ORT</text>
+    <text x="320" y="352" class="lbl">Leistung</text><rect x="420" y="340" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+  <!-- Mutter -->
+  <rect x="600" y="252" width="120" height="14" fill="#c7ccd4"/><text x="605" y="263" class="s" font-size="12" font-weight="700" fill="#334155">Mutter</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="600" y="296" class="lbl">Name</text><rect x="695" y="284" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="600" y="324" class="lbl">Tel. Nummer</text><rect x="695" y="312" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="600" y="352" class="lbl">E-Mail</text><rect x="695" y="340" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="865" y="296" class="lbl">Geburtsdatum</text><rect x="965" y="284" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="865" y="322" class="lbl">Adresse  | Str.</text><rect x="965" y="312" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="865" y="340" class="lbl">PLZ , ORT</text>
+    <text x="865" y="352" class="lbl">Leistung</text><rect x="965" y="340" width="135" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+
+  <!-- ===== Kurs Information ===== -->
+  <text x="55" y="430" class="s h" font-size="22">Kurs Information</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="55" y="462" class="lbl">Förderzeitraum von</text><rect x="190" y="450" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="492" class="lbl">Förderzeitraum bis</text><rect x="190" y="480" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="522" class="lbl">Umfang/  Woche</text><rect x="190" y="510" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="552" class="lbl">Umfang/ Min</text><rect x="190" y="540" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="55" y="582" class="lbl">Angebot für Fächer</text><rect x="190" y="570" width="150" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+
+  <!-- ===== Jobcenter Informationen ===== -->
+  <text x="440" y="430" class="s h" font-size="22">Jobcenter Informationen</text>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="440" y="462" class="lbl">Antrag/ Jobcenter</text><rect x="575" y="450" width="160" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="440" y="492" class="lbl">BG-Nr.</text><rect x="575" y="480" width="160" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="440" y="522" class="lbl">Notizen</text><rect x="575" y="510" width="160" height="90" rx="2" fill="#fff" stroke="#9aa6b5"/>
+    <text x="800" y="462" class="lbl">Datenschutz</text><rect x="900" y="450" width="160" height="20" rx="2" fill="#fff" stroke="#9aa6b5"/>
+  </g>
+
+  <!-- Speicher-Button -->
+  <rect x="940" y="630" width="160" height="42" rx="4" fill="#4f46e5"/><text x="1020" y="657" class="s" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Speicher</text>
+
+  <!-- Datenschutz-Hinweis (leeres Formular, keine echten Daten) -->
+  <text x="55" y="690" class="s" font-size="11" fill="#64748b">Leeres Eingabeformular – es werden keine echten Kundendaten angezeigt.</text>
+</svg>

@@ -46,18 +46,44 @@ export const site = {
 
 // Skill-Gruppen / Skill categories.
 // HIER kannst du Technologien hinzufügen oder entfernen.
-export const skillGroups = [
+//
+// Anzeige-Logik (siehe components/Skills.tsx):
+//   - Standard: Kategorie-Name + die ersten `primaryCount` Skills (Default 4).
+//   - "Mehr anzeigen": alle Skills + optionale `usage`-Beschreibung.
+// Optionale Felder pro Gruppe:
+//   - primaryCount?: number  -> wie viele Skills standardmäßig sichtbar sind
+//   - usage?: string         -> kurze Erklärung, wo du die Skills genutzt hast
+export type SkillGroup = {
+  title: string;
+  skills: string[];
+  primaryCount?: number;
+  usage?: string;
+};
+
+export const skillGroups: SkillGroup[] = [
   {
     title: "Software Development",
-    skills: ["C#", "WinForms", "TypeScript", "JavaScript", "Python"],
+    skills: ["C#", "WinForms", "TypeScript", "JavaScript", "Python", "VBA"],
+    usage:
+      "Eingesetzt beim Finanz Manager (C#/WinForms), dem KI-Dokumentensortierer (Python) und diesem Portfolio (TypeScript).",
   },
   {
     title: "Web & UI",
     skills: ["Next.js", "React", "Tailwind CSS", "Responsive Design"],
+    usage:
+      "Genutzt für den Aufbau dieses Portfolios als moderne, responsive Next.js-Anwendung.",
   },
   {
     title: "Databases",
     skills: ["Microsoft Access", "SQL", "Data Modeling", "CRUD Operations"],
+    usage:
+      "Verwendet im Finanz Manager für Datenmodellierung und CRUD-Operationen mit Microsoft Access.",
+  },
+  {
+    title: "Tools",
+    skills: ["Git", "GitHub", "VS Code", "Windsurf", "Windows", "Linux"],
+    usage:
+      "Tägliche Werkzeuge für Entwicklung, Versionsverwaltung und Arbeit unter Windows und Linux.",
   },
   {
     title: "Automation & Server",
@@ -68,6 +94,8 @@ export const skillGroups = [
       "OneDrive Automation",
       "Telegram Bot API",
     ],
+    usage:
+      "Genutzt für den 24/7-Betrieb des KI-Dokumentensortierers als systemd-Dienst auf einem Ubuntu-Server.",
   },
   {
     title: "AI & APIs",
@@ -77,10 +105,22 @@ export const skillGroups = [
       "API Integration",
       "Workflow Automation",
     ],
+    usage:
+      "Verwendet zur KI-gestützten Dokumentenanalyse mit der Google-Gemini-API im Dokumentensortierer.",
   },
   {
-    title: "Tools",
-    skills: ["Git", "GitHub", "VS Code", "Windsurf", "Windows", "Linux"],
+    title: "Excel & Office Automation",
+    skills: [
+      "Excel",
+      "VBA",
+      "UserForms",
+      "Makros",
+      "Excel-Formeln",
+      "Tabellenverknüpfungen",
+      "Rechnungsautomatisierung",
+    ],
+    usage:
+      "Eingesetzt im Excel/VBA-Tool zur Kunden- und Rechnungsverwaltung mit UserForms, Makros und automatischen Berechnungen.",
   },
 ];
 

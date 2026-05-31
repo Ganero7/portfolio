@@ -1,0 +1,26 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AK Logo">
+  <defs>
+    <linearGradient id="ak-logo-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#ak-logo-bg)"/>
+
+  <!-- Dezente Code-Klammern (Entwickler-Touch), Indigo -->
+  <g stroke="#6366f1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9">
+    <path d="M13 24 L8 32 L13 40"/>
+    <path d="M51 24 L56 32 L51 40"/>
+  </g>
+
+  <!-- Monogramm "AK" -->
+  <g stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- A -->
+    <path d="M19 43 L25 21 L31 43"/>
+    <path d="M21.2 35.5 L28.8 35.5"/>
+    <!-- K -->
+    <path d="M37 21 L37 43"/>
+    <path d="M47 21 L37 32 L47 43"/>
+  </g>
+</svg>

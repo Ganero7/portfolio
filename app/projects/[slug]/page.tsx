@@ -7,7 +7,7 @@ import { getProject, projects } from "@/content/projects";
 
 type Params = { slug: string };
 
-// Erzeugt statische Seiten für /projects/ai-document-sorter und /projects/finance-manager.
+// Erzeugt statische Seiten für alle Projekte aus content/projects.ts (ein Eintrag pro slug).
 export function generateStaticParams(): Params[] {
   return projects.map((p) => ({ slug: p.slug }));
 }

@@ -32,9 +32,17 @@ export default function Header() {
         {/* Logo / Name -> immer zurück zur Startseite */}
         <Link
           href="/#home"
-          className="text-base font-bold tracking-tight text-slate-900 dark:text-white"
+          className="flex items-center gap-2.5 text-base font-bold tracking-tight text-slate-900 dark:text-white"
         >
-          {site.name}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo.svg"
+            alt="AK Logo"
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded-lg"
+          />
+          <span>{site.name}</span>
         </Link>
 
         {/* Desktop-Navigation */}
