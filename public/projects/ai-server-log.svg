@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Server-Log: gemini-doc-sorter.service (journalctl)">
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; font-size: 17px; }
+    .slate { fill: #cbd5e1; } .muted { fill: #64748b; } .green { fill: #34d399; }
+    .indigo { fill: #818cf8; } .amber { fill: #fbbf24; } .key { fill: #a5b4fc; } .str { fill: #6ee7b7; }
+  </style>
+  <rect width="1280" height="720" fill="#020617"/>
+  <!-- Fenster -->
+  <rect x="48" y="40" width="1184" height="640" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Titelleiste -->
+  <rect x="48" y="40" width="1184" height="46" rx="16" fill="#0f172a"/>
+  <rect x="48" y="70" width="1184" height="16" fill="#0f172a"/>
+  <circle cx="78" cy="63" r="7" fill="#ef4444"/><circle cx="104" cy="63" r="7" fill="#f59e0b"/><circle cx="130" cy="63" r="7" fill="#22c55e"/>
+  <text x="640" y="69" class="mono" fill="#64748b" text-anchor="middle">root@ubuntu: ~/scanner — journalctl</text>
+  <g class="mono">
+    <text x="74" y="118" class="muted">root@ubuntu:~/scanner#</text><text x="320" y="118" class="slate">systemctl status gemini-doc-sorter.service</text>
+    <circle cx="84" cy="142" r="6" class="green" fill="#22c55e"/>
+    <text x="104" y="148" class="slate">gemini-doc-sorter.service — Gemini AI Document Sorter</text>
+    <text x="104" y="174" class="muted">Loaded: loaded (/etc/systemd/system/...); <tspan class="green">enabled</tspan></text>
+    <text x="104" y="200" class="muted">Active: <tspan class="green">active (running)</tspan> since Sat 2026-05-30 10:05:20 UTC</text>
+    <text x="104" y="226" class="muted">Main PID: 4128795 (python) · Memory: 55.4M · CPU: 1.125s</text>
+    <text x="74" y="262" class="muted">root@ubuntu:~/scanner#</text><text x="320" y="262" class="slate">journalctl -u gemini-doc-sorter.service -f</text>
+    <text x="74" y="294" class="indigo">python[4128795]:</text><text x="296" y="294" class="slate">Gemini document sorter started</text>
+    <text x="74" y="320" class="indigo">python[4128795]:</text><text x="296" y="320" class="slate">Watching: ScanToOnedrive:Scann-home/Scan</text>
+    <text x="74" y="346" class="indigo">python[4128795]:</text><text x="296" y="346" class="slate">Model: gemini-2.5-flash</text>
+    <text x="74" y="372" class="indigo">python[4128795]:</text><text x="296" y="372" class="green">New PDF: Epson_30052026110700.pdf</text>
+    <text x="74" y="398" class="indigo">python[4128795]:</text><text x="296" y="398" class="amber">AI analysis attempt 1/5</text>
+    <text x="296" y="424" class="slate">{</text>
+    <text x="326" y="450"><tspan class="key">"person"</tspan><tspan class="slate">: </tspan><tspan class="str">"Abdul"</tspan><tspan class="slate">,</tspan></text>
+    <text x="326" y="476"><tspan class="key">"date"</tspan><tspan class="slate">: </tspan><tspan class="str">"2026-03-17"</tspan><tspan class="slate">,</tspan></text>
+    <text x="326" y="502"><tspan class="key">"category"</tspan><tspan class="slate">: </tspan><tspan class="str">"Persoenliche_Dokumente"</tspan><tspan class="slate">,</tspan></text>
+    <text x="326" y="528"><tspan class="key">"title_de"</tspan><tspan class="slate">: </tspan><tspan class="str">"Zusatzblatt Aufenthaltstitel"</tspan><tspan class="slate">,</tspan></text>
+    <text x="326" y="554"><tspan class="key">"confidence"</tspan><tspan class="slate">: </tspan><tspan class="amber">0.9</tspan></text>
+    <text x="296" y="580" class="slate">}</text>
+    <text x="74" y="606" class="indigo">python[4128795]:</text><text x="296" y="606" class="slate">Moving to: .../2026-03-17_Abdul_..._Aufenthaltstitel.pdf</text>
+    <text x="74" y="632" class="indigo">python[4128795]:</text><text x="296" y="632" class="green">Telegram document sent. Done.</text>
+  </g>
+</svg>

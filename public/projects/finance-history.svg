@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Finanz Manager – Historie">
+  <style>.s{font-family:'Inter',system-ui,'Segoe UI',sans-serif;}</style>
+  <rect width="1280" height="720" fill="#e2e8f0"/>
+  <rect x="40" y="30" width="1200" height="660" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Titelleiste -->
+  <path d="M40 44 a14 14 0 0 1 14 -14 h1172 a14 14 0 0 1 14 14 v28 h-1200 z" fill="#4f46e5"/>
+  <text x="68" y="60" class="s" font-size="16" font-weight="700" fill="#ffffff">Finanz Manager</text>
+  <line x1="1150" y1="51" x2="1166" y2="51" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="1182" y="44" width="14" height="14" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M1212 44 l14 14 M1226 44 l-14 14" stroke="#ffffff" stroke-width="1.5"/>
+  <!-- Haupt-Tabs -->
+  <rect x="40" y="72" width="1200" height="44" fill="#f8fafc"/><line x1="40" y1="116" x2="1240" y2="116" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g class="s" font-size="15" fill="#64748b" font-weight="600">
+    <text x="72" y="100">Neue Transaktion</text>
+    <text x="240" y="100">Alle Transaktionen</text>
+    <text x="420" y="100" fill="#4f46e5">Historie</text>
+    <text x="520" y="100">Auswertungen</text>
+    <text x="690" y="100">Einstellungen</text>
+  </g>
+  <rect x="414" y="113" width="74" height="3" fill="#4f46e5"/>
+  <!-- Filterleiste -->
+  <g class="s" font-size="13" font-weight="600" fill="#334155">
+    <text x="60" y="150">Benutzer:</text><rect x="125" y="134" width="120" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="135" y="151">Alle</text>
+    <text x="265" y="150">Aktion:</text><rect x="320" y="134" width="120" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="330" y="151">Alle</text>
+    <text x="60" y="184">Von:</text><rect x="95" y="170" width="100" height="24" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="103" y="187">30.4.2026</text>
+    <text x="210" y="184">Bis:</text><rect x="240" y="170" width="100" height="24" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="248" y="187">31.5.2026</text>
+  </g>
+  <rect x="465" y="134" width="100" height="28" rx="6" fill="#2563eb"/><text x="515" y="153" class="s" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Filtern</text>
+  <rect x="575" y="134" width="120" height="28" rx="6" fill="#64748b"/><text x="635" y="153" class="s" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Zurücksetzen</text>
+  <!-- Tabelle -->
+  <rect x="40" y="208" width="1200" height="38" fill="#334155"/>
+  <g class="s" font-size="12.5" font-weight="700" fill="#ffffff">
+    <text x="56" y="232">ID</text><text x="110" y="232">Typ</text><text x="200" y="232">Firma</text><text x="290" y="232">Kategorie</text><text x="380" y="232">Datum</text><text x="470" y="232">Firmenname</text><text x="580" y="232">Artikel</text><text x="680" y="232">Betrag (€)</text><text x="780" y="232">Erstellt von</text><text x="890" y="232">Erstellt am</text><text x="1010" y="232">Geändert ...</text><text x="1130" y="232">Geändert ...</text>
+  </g>
+  <!-- Zeilen -->
+  <rect x="40" y="246" width="1200" height="30" fill="#2563eb"/>
+  <g class="s" font-size="12.5" fill="#ffffff">
+    <text x="56" y="266">4</text><text x="110" y="266">Ausgabe</text><rect x="195" y="256" width="44" height="12" fill="#0f172a"/><text x="290" y="266">Lohn</text><text x="380" y="266">31.5.2026</text><text x="470" y="266">Test</text><text x="580" y="266">TestArtikel</text><text x="680" y="266">24,00 €</text><text x="780" y="266">admin</text><text x="890" y="266">31.5.2026 05:37</text>
+  </g>
+  <g class="s" font-size="12.5" fill="#334155">
+    <text x="56" y="300">3</text><text x="110" y="300">Einnahme</text><rect x="195" y="290" width="44" height="12" fill="#0f172a"/><text x="290" y="300">Einnahme</text><text x="380" y="300">31.5.2026</text><text x="470" y="300">Test</text><text x="580" y="300">TestArtikel</text><text x="680" y="300">30,00 €</text><text x="780" y="300">admin</text><text x="890" y="300">31.5.2026 05:36</text>
+    <text x="56" y="330">2</text><text x="110" y="330">Einnahme</text><rect x="195" y="320" width="44" height="12" fill="#0f172a"/><text x="290" y="330">Einnahme</text><text x="380" y="330">31.5.2026</text><text x="470" y="330">Test</text><text x="580" y="330">TestArtikel</text><text x="680" y="330">33,00 €</text><text x="780" y="330">admin</text><text x="890" y="330">31.5.2026 05:35</text>
+    <text x="56" y="360">1</text><text x="110" y="360">Einnahme</text><rect x="195" y="350" width="44" height="12" fill="#0f172a"/><text x="290" y="360">Einnahme</text><text x="380" y="360">7.9.2025</text><text x="470" y="360">asdf</text><text x="580" y="360">asdf</text><text x="680" y="360">35,00 €</text><text x="780" y="360">admin</text><text x="890" y="360">7.9.2025 16:28</text>
+  </g>
+  <line x1="40" y1="276" x2="1240" y2="276" stroke="#e2e8f0"/><line x1="40" y1="306" x2="1240" y2="306" stroke="#e2e8f0"/><line x1="40" y1="336" x2="1240" y2="336" stroke="#e2e8f0"/>
+</svg>

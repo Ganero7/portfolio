@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Automatisch umbenannte und einsortierte Datei">
+  <style>
+    .sans { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+  <!-- Fenster -->
+  <rect x="60" y="60" width="1160" height="600" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Kopfzeile / Breadcrumb -->
+  <rect x="60" y="60" width="1160" height="64" rx="16" fill="#4f46e5"/>
+  <rect x="60" y="92" width="1160" height="32" fill="#4f46e5"/>
+  <text x="92" y="100" class="sans" font-size="22" font-weight="700" fill="#ffffff">ScanToOnedrive: Familie ▸ Abdul ▸ Scan</text>
+  <!-- Spaltenkopf -->
+  <text x="100" y="168" class="sans" font-size="16" fill="#94a3b8">Name</text>
+  <text x="960" y="168" class="sans" font-size="16" fill="#94a3b8">Geändert</text>
+  <line x1="92" y1="184" x2="1188" y2="184" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Markierte, neu einsortierte Datei -->
+  <rect x="92" y="200" width="1096" height="58" rx="10" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <g transform="translate(112,214)"><rect width="26" height="30" rx="3" fill="#ef4444"/><text x="13" y="22" class="sans" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">PDF</text></g>
+  <text x="156" y="237" class="mono" font-size="18" fill="#1e293b">2026-03-17_Abdul_Persoenliche_Dokumente_Zusatzblatt_Aufenthaltstitel.pdf</text>
+  <text x="960" y="237" class="sans" font-size="16" fill="#64748b">gerade eben</text>
+  <!-- Weitere Dateien (Kontext) -->
+  <g class="mono" font-size="18" fill="#475569">
+    <g transform="translate(112,290)"><rect width="26" height="30" rx="3" fill="#cbd5e1"/></g>
+    <text x="156" y="313">2026-02-28_Abdul_Persoenliche_Dokumente_Meldebescheinigung.pdf</text>
+    <text x="960" y="313" class="sans" font-size="16" fill="#94a3b8">28.02.2026</text>
+    <g transform="translate(112,350)"><rect width="26" height="30" rx="3" fill="#cbd5e1"/></g>
+    <text x="156" y="373">2026-01-15_Abdul_Persoenliche_Dokumente_Aufenthaltstitel.pdf</text>
+    <text x="960" y="373" class="sans" font-size="16" fill="#94a3b8">15.01.2026</text>
+  </g>
+  <!-- Info-Badge -->
+  <rect x="92" y="560" width="540" height="56" rx="10" fill="#ecfdf5"/>
+  <circle cx="124" cy="588" r="11" fill="#22c55e"/><path d="M119 588 l4 4 l7 -8" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="595" class="sans" font-size="17" fill="#065f46">Automatisch umbenannt &amp; in den Zielordner verschoben</text>
+</svg>

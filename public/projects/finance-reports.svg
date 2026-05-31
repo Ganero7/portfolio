@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Finanz Manager – Auswertungen">
+  <style>.s{font-family:'Inter',system-ui,'Segoe UI',sans-serif;}</style>
+  <rect width="1280" height="720" fill="#e2e8f0"/>
+  <rect x="40" y="30" width="1200" height="660" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Titelleiste -->
+  <path d="M40 44 a14 14 0 0 1 14 -14 h1172 a14 14 0 0 1 14 14 v28 h-1200 z" fill="#4f46e5"/>
+  <text x="68" y="60" class="s" font-size="16" font-weight="700" fill="#ffffff">Finanz Manager</text>
+  <line x1="1150" y1="51" x2="1166" y2="51" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="1182" y="44" width="14" height="14" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M1212 44 l14 14 M1226 44 l-14 14" stroke="#ffffff" stroke-width="1.5"/>
+  <!-- Haupt-Tabs -->
+  <rect x="40" y="72" width="1200" height="44" fill="#f8fafc"/><line x1="40" y1="116" x2="1240" y2="116" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g class="s" font-size="15" fill="#64748b" font-weight="600">
+    <text x="72" y="100">Neue Transaktion</text>
+    <text x="240" y="100">Alle Transaktionen</text>
+    <text x="420" y="100">Historie</text>
+    <text x="520" y="100" fill="#4f46e5">Auswertungen</text>
+    <text x="690" y="100">Einstellungen</text>
+  </g>
+  <rect x="514" y="113" width="108" height="3" fill="#4f46e5"/>
+  <!-- Filterleiste -->
+  <g class="s" font-size="13" font-weight="600" fill="#334155">
+    <text x="60" y="150">Firma:</text><rect x="108" y="134" width="140" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="118" y="151" fill="#334155">Alle</text>
+    <text x="268" y="150">Typ:</text><rect x="300" y="134" width="120" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="310" y="151" fill="#334155">Alle</text>
+    <text x="440" y="150">Kategorie:</text><rect x="515" y="134" width="150" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="525" y="151" fill="#334155">Alle</text>
+    <text x="685" y="150">Von:</text><rect x="718" y="134" width="86" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="726" y="151">30.4.2026</text>
+    <text x="815" y="150">Bis:</text><rect x="843" y="134" width="86" height="26" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="851" y="151">31.5.2026</text>
+  </g>
+  <rect x="978" y="132" width="110" height="30" rx="6" fill="#dc2626"/><text x="1033" y="152" class="s" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">PDF Export</text>
+  <rect x="1096" y="132" width="124" height="30" rx="6" fill="#2563eb"/><text x="1158" y="152" class="s" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Aktualisieren</text>
+  <!-- GESAMTSUMME -->
+  <rect x="60" y="178" width="1160" height="150" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="640" y="208" class="s" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">GESAMTSUMME</text>
+  <!-- Tortendiagramm -->
+  <path d="M180 258 L180 212 A46 46 0 0 1 196.9 300.8 Z" fill="#16a34a"/>
+  <path d="M180 258 L196.9 300.8 A46 46 0 0 1 150.6 293.4 Z" fill="#dc2626"/>
+  <path d="M180 258 L150.6 293.4 A46 46 0 0 1 134.4 263.8 Z" fill="#94a3b8"/>
+  <path d="M180 258 L134.4 263.8 A46 46 0 0 1 180 212 Z" fill="#eab308"/>
+  <g class="s" font-size="11" fill="#475569">
+    <rect x="250" y="248" width="9" height="9" fill="#16a34a"/><text x="264" y="257">Einnahmen (44%)</text>
+    <rect x="250" y="264" width="9" height="9" fill="#94a3b8"/><text x="264" y="273">MwSt (12%)</text>
+    <rect x="380" y="248" width="9" height="9" fill="#dc2626"/><text x="394" y="257">Ausgaben (17%)</text>
+    <rect x="380" y="264" width="9" height="9" fill="#eab308"/><text x="394" y="273">Saldo (27%)</text>
+  </g>
+  <g class="s">
+    <text x="560" y="235" font-size="14" font-weight="700" fill="#16a34a">Einnahmen</text><text x="560" y="258" font-size="15" fill="#065f46">63,00 € (MwSt: 11,97 €)</text>
+    <text x="900" y="235" font-size="14" font-weight="700" fill="#dc2626">Ausgaben</text><text x="900" y="258" font-size="15" fill="#991b1b">24,00 € (MwSt: 4,56 €)</text>
+    <text x="560" y="300" font-size="14" font-weight="700" fill="#475569">Gesamt MwSt</text><text x="700" y="300" font-size="15" fill="#334155">16,53 €</text>
+    <text x="900" y="300" font-size="14" font-weight="700" fill="#16a34a">Saldo</text><text x="980" y="300" font-size="15" fill="#065f46">39,00 €</text>
+  </g>
+  <!-- Firmen-Karten -->
+  <g class="s" font-size="13">
+    <!-- Karte 1 -->
+    <rect x="60" y="340" width="372" height="150" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="80" y="356" width="120" height="14" rx="2" fill="#1e293b"/>
+    <text x="80" y="392" font-weight="700" fill="#16a34a">Einnahmen</text><text x="80" y="412" fill="#334155">0,00 € (MwSt: 0,00 €)</text>
+    <text x="80" y="436" font-weight="700" fill="#dc2626">Ausgaben</text><text x="80" y="456" fill="#334155">24,00 € (MwSt: 4,56 €)</text>
+    <text x="240" y="392" font-weight="700" fill="#475569">Gesamt MwSt</text><text x="240" y="412" fill="#334155">4,56 €</text>
+    <text x="240" y="436" font-weight="700" fill="#dc2626">Saldo</text><text x="240" y="456" fill="#991b1b">-24,00 €</text>
+    <!-- Karte 2 -->
+    <rect x="454" y="340" width="372" height="150" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="474" y="356" width="120" height="14" rx="2" fill="#1e293b"/>
+    <text x="474" y="392" font-weight="700" fill="#16a34a">Einnahmen</text><text x="474" y="412" fill="#334155">33,00 € (MwSt: 6,27 €)</text>
+    <text x="474" y="436" font-weight="700" fill="#dc2626">Ausgaben</text><text x="474" y="456" fill="#334155">0,00 € (MwSt: 0,00 €)</text>
+    <text x="634" y="392" font-weight="700" fill="#475569">Gesamt MwSt</text><text x="634" y="412" fill="#334155">6,27 €</text>
+    <text x="634" y="436" font-weight="700" fill="#16a34a">Saldo</text><text x="634" y="456" fill="#065f46">33,00 €</text>
+    <!-- Karte 3 -->
+    <rect x="848" y="340" width="372" height="150" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="868" y="356" width="120" height="14" rx="2" fill="#1e293b"/>
+    <text x="868" y="392" font-weight="700" fill="#16a34a">Einnahmen</text><text x="868" y="412" fill="#334155">30,00 € (MwSt: 5,70 €)</text>
+    <text x="868" y="436" font-weight="700" fill="#dc2626">Ausgaben</text><text x="868" y="456" fill="#334155">0,00 € (MwSt: 0,00 €)</text>
+    <text x="1028" y="392" font-weight="700" fill="#475569">Gesamt MwSt</text><text x="1028" y="412" fill="#334155">5,70 €</text>
+    <text x="1028" y="436" font-weight="700" fill="#16a34a">Saldo</text><text x="1028" y="456" fill="#065f46">30,00 €</text>
+  </g>
+  <!-- Zeitraum -->
+  <text x="60" y="528" class="s" font-size="17" font-weight="800" fill="#1e293b">Zeitraum: 30.04.2026 – 31.05.2026</text>
+  <!-- Mitarbeiterkosten -->
+  <text x="60" y="562" class="s" font-size="16" font-weight="700" fill="#475569">Mitarbeiterkosten</text>
+  <g class="s" font-size="13">
+    <g>
+      <rect x="60" y="576" width="215" height="86" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="76" y="604" font-weight="700" fill="#334155">Anna Schmidt</text><text x="76" y="628" fill="#dc2626" font-weight="700">4224,00 €</text><text x="76" y="648" fill="#94a3b8">(29,3% der Lohnkosten)</text>
+      <rect x="290" y="576" width="215" height="86" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="306" y="604" font-weight="700" fill="#334155">Lisa Mueller</text><text x="306" y="628" fill="#dc2626" font-weight="700">3900,00 €</text><text x="306" y="648" fill="#94a3b8">(27,0% der Lohnkosten)</text>
+      <rect x="520" y="576" width="215" height="86" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="536" y="604" font-weight="700" fill="#334155">Max Mustermann</text><text x="536" y="628" fill="#dc2626" font-weight="700">3500,00 €</text><text x="536" y="648" fill="#94a3b8">(24,3% der Lohnkosten)</text>
+      <rect x="750" y="576" width="215" height="86" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="766" y="604" font-weight="700" fill="#334155">Tom Weber</text><text x="766" y="628" fill="#dc2626" font-weight="700">2800,00 €</text><text x="766" y="648" fill="#94a3b8">(19,4% der Lohnkosten)</text>
+      <rect x="980" y="576" width="240" height="86" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+      <text x="996" y="604" font-weight="700" fill="#1e293b">Gesamt Lohnkosten</text><text x="996" y="628" fill="#dc2626" font-weight="800" font-size="15">14424,00 €</text><text x="996" y="648" fill="#64748b">(4 Mitarbeiter)</text>
+    </g>
+  </g>
+</svg>

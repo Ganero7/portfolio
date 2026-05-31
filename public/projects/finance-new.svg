@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Finanz Manager – Neue Transaktion">
+  <style>.s{font-family:'Inter',system-ui,'Segoe UI',sans-serif;}</style>
+  <rect width="1280" height="720" fill="#e2e8f0"/>
+  <rect x="40" y="30" width="1200" height="660" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Titelleiste -->
+  <path d="M40 44 a14 14 0 0 1 14 -14 h1172 a14 14 0 0 1 14 14 v28 h-1200 z" fill="#4f46e5"/>
+  <text x="68" y="60" class="s" font-size="16" font-weight="700" fill="#ffffff">Finanz Manager</text>
+  <line x1="1150" y1="51" x2="1166" y2="51" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="1182" y="44" width="14" height="14" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M1212 44 l14 14 M1226 44 l-14 14" stroke="#ffffff" stroke-width="1.5"/>
+  <!-- Haupt-Tabs -->
+  <rect x="40" y="72" width="1200" height="44" fill="#f8fafc"/><line x1="40" y1="116" x2="1240" y2="116" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g class="s" font-size="15" fill="#64748b" font-weight="600">
+    <text x="72" y="100" fill="#4f46e5">Neue Transaktion</text>
+    <text x="240" y="100">Alle Transaktionen</text>
+    <text x="420" y="100">Historie</text>
+    <text x="520" y="100">Auswertungen</text>
+    <text x="690" y="100">Einstellungen</text>
+  </g>
+  <rect x="66" y="113" width="142" height="3" fill="#4f46e5"/>
+  <!-- Einnahme / Ausgabe -->
+  <rect x="420" y="134" width="200" height="40" rx="6" fill="#16a34a"/><text x="520" y="160" class="s" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Einnahme</text>
+  <rect x="640" y="134" width="200" height="40" rx="6" fill="#dc2626" stroke="#0f172a" stroke-width="2"/><text x="740" y="160" class="s" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Ausgabe</text>
+  <!-- Kategorie-Buttons -->
+  <rect x="300" y="190" width="180" height="36" rx="6" fill="#2563eb"/><text x="390" y="213" class="s" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Lohn</text>
+  <rect x="500" y="190" width="180" height="36" rx="6" fill="#1e293b"/><text x="590" y="213" class="s" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Fixkosten</text>
+  <rect x="700" y="190" width="180" height="36" rx="6" fill="#eab308"/><text x="790" y="213" class="s" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Unfixkosten</text>
+  <!-- Unterkategorien (anonymisiert) -->
+  <rect x="300" y="232" width="180" height="36" rx="6" fill="#0d9488"/><rect x="350" y="245" width="80" height="11" fill="#0f172a"/>
+  <rect x="500" y="232" width="180" height="36" rx="6" fill="#6d28d9"/><rect x="550" y="245" width="80" height="11" fill="#0f172a"/>
+  <rect x="700" y="232" width="180" height="36" rx="6" fill="#dc2626"/><rect x="750" y="245" width="80" height="11" fill="#0f172a"/>
+  <!-- Formular -->
+  <g class="s" font-size="15" font-weight="700" fill="#334155">
+    <text x="60" y="312">Datum:</text>
+    <text x="60" y="356">Firmenname:</text>
+    <text x="60" y="400">Artikel:</text>
+    <text x="60" y="444">Betrag (€):</text>
+    <text x="60" y="488">Mehrwertsteuer:</text>
+    <text x="60" y="532">Rechnungsnummer:</text>
+    <text x="60" y="576">Zahlungsart:</text>
+    <text x="60" y="620">Notiz:</text>
+  </g>
+  <rect x="230" y="294" width="240" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="242" y="314" class="s" font-size="14" fill="#334155">5/31/2026</text><path d="M452 305 l6 6 l6 -6" stroke="#64748b" stroke-width="1.5" fill="none"/>
+  <rect x="230" y="338" width="240" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="230" y="382" width="240" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="230" y="426" width="180" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="242" y="446" class="s" font-size="14" fill="#334155">0,00</text>
+  <!-- MwSt Checkboxen -->
+  <rect x="230" y="476" width="16" height="16" rx="3" fill="#fff" stroke="#cbd5e1"/><text x="254" y="489" class="s" font-size="14" fill="#334155">7%</text>
+  <rect x="300" y="476" width="16" height="16" rx="3" fill="#2563eb"/><path d="M303 484 l3 3 l6 -7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="324" y="489" class="s" font-size="14" fill="#334155">19%</text>
+  <rect x="230" y="514" width="240" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="230" y="558" width="240" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="242" y="578" class="s" font-size="14" fill="#334155">Bar</text><path d="M452 569 l6 6 l6 -6" stroke="#64748b" stroke-width="1.5" fill="none"/>
+  <rect x="230" y="600" width="240" height="64" rx="5" fill="#fff" stroke="#cbd5e1"/>
+  <!-- Speichern -->
+  <rect x="540" y="630" width="160" height="40" rx="6" fill="#2563eb"/><text x="620" y="656" class="s" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Speichern</text>
+</svg>
